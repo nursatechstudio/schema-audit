@@ -1,6 +1,6 @@
 # Schema Audit Report
 
-Generated: 2026-12-31T15:09:31.490Z UTC
+Generated: 2027-01-01T15:40:43.039Z UTC
 
 | Page | Score | JSON-LD blocks | Schema objects | Findings |
 |---|---:|---:|---:|---|
